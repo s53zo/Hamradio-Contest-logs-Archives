@@ -1,0 +1,20 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-432MHZ-UKAC
+CALLSIGN: G0LTG
+CATEGORY-MODE: SSB
+CATEGORY-BAND: 70CM
+GRID-LOCATOR: IO81RF
+CATEGORY: AL
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=432MHz+UKAC&Date=261110&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=5142; excluded rows=1.
+QSO:   432 PH 2026-11-10 2017 G0LTG         59 1 IO81RF          M0ALW         59 4 IO81UF
+QSO:   432 PH 2026-11-10 2019 G0LTG         52 2 IO81RF          M0GHZ         59 16 IO81VK
+QSO:   432 PH 2026-11-10 2021 G0LTG         59 3 IO81RF          G3TKF         59 7 IO81RI
+QSO:   432 PH 2026-11-10 2038 G0LTG         57 4 IO81RF          2E0OUT        59 13 IO81WO
+QSO:   432 PH 2026-11-10 2039 G0LTG         59 5 IO81RF          G1YBB/P       59 54 IO82LB
+END-OF-LOG:
