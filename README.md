@@ -76,11 +76,11 @@ requests through this repository's Issues.
 ## Archive Snapshot
 
 <!-- STATS:START -->
-SH6-indexed snapshot counted on 2026-12-03:
+SH6-indexed snapshot counted on 2026-12-04:
 
-- total indexed log files: 2,517,656
-- source/public indexed log files: 2,040,551
-- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 477,105
+- total indexed log files: 2,517,804
+- source/public indexed log files: 2,040,697
+- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 477,107
 - unique source/public callsigns in the SH6 index: 185,598
 - contest roots in the SH6 index: 39
 - SQLite shard files in `SH6/`: 256
@@ -122,7 +122,7 @@ directories are not indexed.
 | RussianRadioTeamChampionship | 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 3,883 |
 | SAC | 2021, 2023, 2024, 2025 | 11,330 |
 | SPDX contest | 2019, 2020, 2021, 2023, 2024, 2025, 2026 | 18,880 |
-| TTC-SPCWC | 2026 | 2,802 |
+| TTC-SPCWC | 2026 | 2,950 |
 | URE | 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | 58,424 |
 | WAE | 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 50,708 |
 | WRTC | 2018, 2026 | 3,216 |
