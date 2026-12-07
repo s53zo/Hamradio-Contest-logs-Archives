@@ -78,9 +78,9 @@ requests through this repository's Issues.
 <!-- STATS:START -->
 SH6-indexed snapshot counted on 2026-12-07:
 
-- total indexed log files: 2,529,434
-- source/public indexed log files: 2,049,951
-- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 479,483
+- total indexed log files: 2,529,484
+- source/public indexed log files: 2,049,995
+- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 479,489
 - unique source/public callsigns in the SH6 index: 185,893
 - contest roots in the SH6 index: 39
 - SQLite shard files in `SH6/`: 256
@@ -129,7 +129,7 @@ directories are not indexed.
 | WW PMC | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 8,818 |
 | WWDIGI | 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 15,190 |
 | WednesdayMiniTest40m | 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 5,133 |
-| WednesdayMiniTest80m | 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 14,379 |
+| WednesdayMiniTest80m | 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 14,429 |
 | YOTA_Contest | 2021, 2022, 2023, 2024, 2025, 2026 | 14,127 |
 | YU DX Contest | 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 6,255 |
 | YuriGagarinDXContest | 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 11,858 |
