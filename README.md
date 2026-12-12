@@ -78,10 +78,10 @@ requests through this repository's Issues.
 <!-- STATS:START -->
 SH6-indexed snapshot counted on 2026-12-12:
 
-- total indexed log files: 2,532,038
-- source/public indexed log files: 2,051,934
-- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 480,104
-- unique source/public callsigns in the SH6 index: 185,946
+- total indexed log files: 2,532,126
+- source/public indexed log files: 2,052,010
+- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 480,116
+- unique source/public callsigns in the SH6 index: 185,966
 - contest roots in the SH6 index: 39
 - SQLite shard files in `SH6/`: 256
 <!-- STATS:END -->
@@ -128,10 +128,10 @@ directories are not indexed.
 | WRTC | 2018, 2026 | 3,216 |
 | WW PMC | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 8,818 |
 | WWDIGI | 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 15,190 |
-| WednesdayMiniTest40m | 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 5,211 |
+| WednesdayMiniTest40m | 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 5,212 |
 | WednesdayMiniTest80m | 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 14,466 |
 | YOTA_Contest | 2021, 2022, 2023, 2024, 2025, 2026 | 14,127 |
 | YU DX Contest | 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 6,255 |
-| YuriGagarinDXContest | 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 11,858 |
+| YuriGagarinDXContest | 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 11,945 |
 | ZRS KVP | 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 4,193 |
 <!-- YEARS:END -->
