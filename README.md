@@ -76,12 +76,12 @@ requests through this repository's Issues.
 ## Archive Snapshot
 
 <!-- STATS:START -->
-SH6-indexed snapshot counted on 2026-12-12:
+SH6-indexed snapshot counted on 2026-12-14:
 
-- total indexed log files: 2,532,126
-- source/public indexed log files: 2,052,010
-- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 480,116
-- unique source/public callsigns in the SH6 index: 185,966
+- total indexed log files: 2,535,247
+- source/public indexed log files: 2,054,596
+- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 480,651
+- unique source/public callsigns in the SH6 index: 186,037
 - contest roots in the SH6 index: 39
 - SQLite shard files in `SH6/`: 256
 <!-- STATS:END -->
@@ -102,7 +102,7 @@ directories are not indexed.
 | CQWPXRTTY | 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 62,174 |
 | CQWW | 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 435,105 |
 | CQWWRTTY | 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 72,281 |
-| DARC | 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 50,593 |
+| DARC | 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 53,489 |
 | EU VHF CONTESTS | 1980, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 622,879 |
 | EUDX contest | 2023, 2024, 2025, 2026 | 9,326 |
 | EUHFC | 2001, 2002, 2003, 2004, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026 | 28,736 |
@@ -117,7 +117,7 @@ directories are not indexed.
 | REF | 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 41,552 |
 | RFChampionshipCW | 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 2,488 |
 | RSGB_HF | 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026 | 83,030 |
-| RSGB_VHF | 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026 | 146,813 |
+| RSGB_VHF | 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026 | 147,038 |
 | RussianDXContest | 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 10,787 |
 | RussianRadioTeamChampionship | 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 3,883 |
 | SAC | 2021, 2023, 2024, 2025 | 11,330 |
