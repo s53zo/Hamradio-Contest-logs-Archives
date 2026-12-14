@@ -1,0 +1,20 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-UKAC
+CALLSIGN: G0MTK
+CATEGORY-MODE: SSB
+CATEGORY-BAND: 2M
+GRID-LOCATOR: IO90QT
+CATEGORY: AR
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+UKAC&Date=261201&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6565; excluded rows=1.
+QSO:   144 PH 2026-12-01 2057 G0MTK         59 1 IO90QT          G8IQL         59 43 IO90LX
+QSO:   144 PH 2026-12-01 2105 G0MTK         59 2 IO90QT          G0PBV         59 1 IO90ST
+QSO:   144 PH 2026-12-01 2115 G0MTK         59 3 IO90QT          G0XDI         59 61 IO91RP
+QSO:   144 PH 2026-12-01 2123 G0MTK         59 4 IO90QT          G3SXE         59 12 IO90TU
+QSO:   144 PH 2026-12-01 2126 G0MTK         59 5 IO90QT          G8AQX         59 6 IO90TU
+END-OF-LOG:

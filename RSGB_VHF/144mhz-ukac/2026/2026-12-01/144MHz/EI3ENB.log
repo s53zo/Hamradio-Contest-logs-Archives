@@ -1,0 +1,21 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-UKAC
+CALLSIGN: EI3ENB
+CATEGORY-MODE: SSB
+CATEGORY-BAND: 2M
+GRID-LOCATOR: IO62JH
+CATEGORY: AR
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+UKAC&Date=261201&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6565; excluded rows=1.
+QSO:   144 PH 2026-12-01 2007 EI3ENB        55 1 IO62JH          M0WLF         55 7 IO81QJ
+QSO:   144 PH 2026-12-01 2024 EI3ENB        59 2 IO62JH          G4CLA         59 43 IO92JL
+QSO:   144 PH 2026-12-01 2104 EI3ENB        55 3 IO62JH          G4EPA         55 27 IO92KI
+QSO:   144 PH 2026-12-01 2108 EI3ENB        59 4 IO62JH          G4ASR         55 90 IO81MX
+QSO:   144 PH 2026-12-01 2119 EI3ENB        51 5 IO62JH          G0ODQ         53 52 IO91MI
+QSO:   144 PH 2026-12-01 2210 EI3ENB        55 6 IO62JH          G7LRQ         55 131 JO03BC
+END-OF-LOG:

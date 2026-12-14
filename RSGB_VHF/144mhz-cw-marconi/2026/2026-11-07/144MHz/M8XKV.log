@@ -1,0 +1,19 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-CW-MARCONI
+CALLSIGN: M8XKV
+CATEGORY-MODE: CW
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: CHECKLOG
+GRID-LOCATOR: IO90KT
+CATEGORY: CheckLog
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+CW+Marconi&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from three-digit sent RST report.
+SOAPBOX: Export source rows=1659; excluded rows=1.
+QSO:   144 CW 2026-11-07 1401 M8XKV         559 1 IO90KT         G3TCU/P       559 1 IO91GI
+QSO:   144 CW 2026-11-07 1419 M8XKV         599 2 IO90KT         G4XZL         599 2 IO90IU
+QSO:   144 CW 2026-11-07 1431 M8XKV         599 3 IO90KT         G0AMS         599 1 IO90JU
+END-OF-LOG:

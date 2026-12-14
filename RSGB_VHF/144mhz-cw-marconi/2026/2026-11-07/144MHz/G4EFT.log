@@ -1,0 +1,20 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-CW-MARCONI
+CALLSIGN: G4EFT
+CATEGORY-MODE: CW
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: SINGLE-OP
+CATEGORY-STATION: FIXED
+GRID-LOCATOR: IO91RG
+CATEGORY: SF
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+CW+Marconi&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from three-digit sent RST report.
+SOAPBOX: Export source rows=1659; excluded rows=1.
+QSO:   144 CW 2026-11-07 1452 G4EFT         599 1 IO91RG         G4RGK         599 12 IO91NO
+QSO:   144 CW 2026-11-07 1546 G4EFT         599 2 IO91RG         G3TCU/P       599 29 IO91GI
+QSO:   144 CW 2026-11-07 1654 G4EFT         599 3 IO91RG         G4YPC         599 4 IO91RH
+END-OF-LOG:

@@ -1,0 +1,25 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-UKAC
+CALLSIGN: M0RJL
+CATEGORY-MODE: SSB
+CATEGORY-BAND: 2M
+GRID-LOCATOR: IO90AR
+CATEGORY: AR
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+UKAC&Date=261201&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6565; excluded rows=1.
+QSO:   144 PH 2026-12-01 2000 M0RJL         59 1 IO90AR          G0FVH         59 1 IO80XR
+QSO:   144 PH 2026-12-01 2002 M0RJL         59 2 IO90AR          M0WEO         59 1 IO90BT
+QSO:   144 PH 2026-12-01 2009 M0RJL         59 3 IO90AR          G0LTG         59 7 IO82RF
+QSO:   144 PH 2026-12-01 2017 M0RJL         56 4 IO90AR          G4LPP         56 14 JO02SS
+QSO:   144 PH 2026-12-01 2021 M0RJL         59 5 IO90AR          G4CLA         59 41 IO92JL
+QSO:   144 PH 2026-12-01 2024 M0RJL         58 6 IO90AR          G3SXE         58 6 IO90TI
+QSO:   144 PH 2026-12-01 2026 M0RJL         58 7 IO90AR          G0GRI         59 4 IO90HX
+QSO:   144 PH 2026-12-01 2034 M0RJL         57 8 IO90AR          G3WGN         59 29 IO80EJ
+QSO:   144 PH 2026-12-01 2040 M0RJL         59 9 IO90AR          M0ALW/P       59 25 IO81RF
+QSO:   144 PH 2026-12-01 2042 M0RJL         59 10 IO90AR         G3UQW         58 6 IO90ES
+END-OF-LOG:

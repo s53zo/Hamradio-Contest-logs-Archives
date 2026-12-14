@@ -1,0 +1,20 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-CW-MARCONI
+CALLSIGN: G3OGP
+CATEGORY-MODE: CW
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: CHECKLOG
+GRID-LOCATOR: IO91SB
+CATEGORY: CheckLog
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+CW+Marconi&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from three-digit sent RST report.
+SOAPBOX: Export source rows=1659; excluded rows=1.
+QSO:   144 CW 2026-11-08 1037 G3OGP         599 1 IO91SB         G3ZBU         599 6 IO91UB
+QSO:   144 CW 2026-11-08 1045 G3OGP         599 2 IO91SB         F6DWG/P       599 31 JN19BQ
+QSO:   144 CW 2026-11-08 1054 G3OGP         599 3 IO91SB         G4RGX         599 44 IO91NO
+QSO:   144 CW 2026-11-08 1059 G3OGP         599 4 IO91SB         G3TCU/P       599 960 IO91GI
+END-OF-LOG:

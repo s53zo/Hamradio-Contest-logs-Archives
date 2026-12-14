@@ -1,0 +1,21 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-CW-MARCONI
+CALLSIGN: EI8KN
+CATEGORY-MODE: CW
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: SINGLE-OP
+CATEGORY-STATION: FIXED
+GRID-LOCATOR: IO62IE
+CATEGORY: 6S
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+CW+Marconi&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from three-digit sent RST report.
+SOAPBOX: Export source rows=1659; excluded rows=1.
+QSO:   144 CW 2026-11-07 1544 EI8KN         559 1 IO62IE         G3TCU/P       579 28 IO91GI
+QSO:   144 CW 2026-11-07 1554 EI8KN         559 2 IO62IE         GW0VFF/P      539 7 IO71TV
+QSO:   144 CW 2026-11-07 2214 EI8KN         559 3 IO62IE         G3XDY         599 57 JO02OB
+QSO:   144 CW 2026-11-08 1105 EI8KN         559 5 IO62IE         G4ZTR         559 37 JO01KW
+END-OF-LOG:
