@@ -12,6 +12,7 @@ SOAPBOX: Source band/frequency precision and duplicate rows retained.
 SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
 SOAPBOX: Mode inferred from FT8 contest context (source mode is generic or absent).
 SOAPBOX: Export source rows=515; excluded rows=0.
+X-PUBLISHED-SCORE: 600
 QSO:   432 FT8 2026-03-11 1903 M1EYP         +14 IO83             G4HGI         -10 IO83
 QSO:   432 FT8 2026-03-11 1914 M1EYP         +40 IO83             G8CZW         +15 IO83
 END-OF-LOG:
