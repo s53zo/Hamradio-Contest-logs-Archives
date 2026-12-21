@@ -1,0 +1,22 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-AFS
+CALLSIGN: M9JWJ
+CATEGORY-MODE: SSB
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: SINGLE-OP
+CATEGORY-STATION: FIXED
+GRID-LOCATOR: IO81VG
+CATEGORY: SF
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+AFS&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6590; excluded rows=4.
+QSO:   144 PH 2026-12-06 1100 M9JWJ         59 1 IO81VG          GD8EXI        53 35 IO74PC
+QSO:   144 PH 2026-12-06 1103 M9JWJ         59 2 IO81VG          2E0NEY        59 31 IO81VK
+QSO:   144 PH 2026-12-06 1139 M9JWJ         59 3 IO81VG          M0GHZ/P       55 88 IO81UN
+QSO:   144 PH 2026-12-06 1206 M9JWJ         57 4 IO81VG          G4ASR         52 99 IO81MX
+QSO:   144 PH 2026-12-06 1244 M9JWJ         56 5 IO81VG          MD0MAN/P      55 41 IO74SE
+END-OF-LOG:

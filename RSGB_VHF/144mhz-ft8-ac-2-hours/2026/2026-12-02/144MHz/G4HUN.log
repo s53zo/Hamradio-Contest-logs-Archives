@@ -1,0 +1,21 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-FT8-AC-2-HOURS
+CALLSIGN: G4HUN
+CATEGORY-MODE: DIGI
+CATEGORY-BAND: 2M
+GRID-LOCATOR: JO02
+CATEGORY: AR
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Band=144&Contest=144MHz+FT8+AC+%282+hours%29&Date=261202&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from FT8 contest context (source mode is generic or absent).
+SOAPBOX: Export source rows=802; excluded rows=0.
+QSO:   144 FT8 2026-12-02 1907 G4HUN         -06 JO02             G0JJG         -18 JO02
+QSO:   144 FT8 2026-12-02 1941 G4HUN         +09 JO02             G8SEI         -17 IO92
+QSO:   144 FT8 2026-12-02 2022 G4HUN         +00 JO02             G8VHI         -19 IO92
+QSO:   144 FT8 2026-12-02 2025 G4HUN         -02 JO02             G7LRQ         -12 JO03
+QSO:   144 FT8 2026-12-02 2030 G4HUN         -09 JO02             M5AEH         -13 JO02
+QSO:   144 FT8 2026-12-02 2032 G4HUN         -08 JO02             G4CXT         -06 JO02
+END-OF-LOG:

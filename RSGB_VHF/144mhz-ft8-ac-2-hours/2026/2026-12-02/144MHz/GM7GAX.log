@@ -1,0 +1,23 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-FT8-AC-2-HOURS
+CALLSIGN: GM7GAX
+CATEGORY-MODE: DIGI
+CATEGORY-BAND: 2M
+GRID-LOCATOR: IO86
+CATEGORY: AO
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Band=144&Contest=144MHz+FT8+AC+%282+hours%29&Date=261202&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from FT8 contest context (source mode is generic or absent).
+SOAPBOX: Export source rows=802; excluded rows=0.
+QSO:   144 FT8 2026-12-02 1908 GM7GAX        -16 IO86             MM7JTE        -12 IO75
+QSO:   144 FT8 2026-12-02 1911 GM7GAX        -03 IO86             GM8MJV        +15 IO85
+QSO:   144 FT8 2026-12-02 1913 GM7GAX        -04 IO86             MM0CEZ        -05 IO75
+QSO:   144 FT8 2026-12-02 1928 GM7GAX        -17 IO86             GM1DSK        -10 IO86
+QSO:   144 FT8 2026-12-02 1950 GM7GAX        -19 IO86             GM1KEN        -20 IO85
+QSO:   144 FT8 2026-12-02 1955 GM7GAX        -17 IO86             GM4JTJ        -18 IO86
+QSO:   144 FT8 2026-12-02 2002 GM7GAX        -10 IO86             GM4FVM        -05 IO85
+QSO:   144 FT8 2026-12-02 2014 GM7GAX        -10 IO86             GM0HTT        -14 IO89
+END-OF-LOG:

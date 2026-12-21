@@ -1,0 +1,21 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-AFS
+CALLSIGN: M7TPE
+CATEGORY-MODE: SSB
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: SINGLE-OP
+CATEGORY-STATION: FIXED
+GRID-LOCATOR: IO81PV
+CATEGORY: SF
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+AFS&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6590; excluded rows=4.
+QSO:   144 PH 2026-12-06 1321 M7TPE         56 1 IO81PV          G4ILI         57 65 IO81WV
+QSO:   144 PH 2026-12-06 1328 M7TPE         52 2 IO81PV          GD8EXI        53 107 IO74PC
+QSO:   144 PH 2026-12-06 1332 M7TPE         59 3 IO81PV          G4ASR         59 122 IO81MX
+QSO:   144 PH 2026-12-06 1334 M7TPE         59 4 IO81PV          M0GHZ/P       55 156 IO81UN
+END-OF-LOG:

@@ -1,0 +1,28 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-AFS
+CALLSIGN: G0CNN
+CATEGORY-MODE: SSB
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: SINGLE-OP
+CATEGORY-STATION: FIXED
+GRID-LOCATOR: IO94GM
+CATEGORY: SF
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+AFS&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6590; excluded rows=4.
+QSO:   144 PH 2026-12-06 1029 G0CNN         51 1 IO94GM          G4ODA         59 19 IO92WS
+QSO:   144 PH 2026-12-06 1033 G0CNN         51 2 IO94GM          G4NBS         44 17 JO02AF
+QSO:   144 PH 2026-12-06 1036 G0CNN         51 3 IO94GM          G3PYE/P       59 20 JO02CE
+QSO:   144 PH 2026-12-06 1044 G0CNN         51 4 IO94GM          G4LIP         55 50 IO92JL
+QSO:   144 PH 2026-12-06 1122 G0CNN         51 5 IO94GM          G8DOH         55 57 IO92FA
+QSO:   144 PH 2026-12-06 1126 G0CNN         51 6 IO94GM          G6WCG/P       51 82 IO93AD
+QSO:   144 PH 2026-12-06 1136 G0CNN         51 7 IO94GM          G0EAK/P       57 54 IO93NI
+QSO:   144 PH 2026-12-06 1319 G0CNN         51 8 IO94GM          M0GHZ/P       53 146 IO81UN
+QSO:   144 PH 2026-12-06 1330 G0CNN         51 9 IO94GM          G8SEI         59 97 IO92FO
+QSO:   144 PH 2026-12-06 1339 G0CNN         59 10 IO94GM         M1TJM         59 1 IO94FN
+QSO:   144 PH 2026-12-06 1349 G0CNN         51 11 IO94GM         G7LRQ         55 107 JO03BC
+END-OF-LOG:

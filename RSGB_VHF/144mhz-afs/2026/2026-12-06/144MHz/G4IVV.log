@@ -1,0 +1,35 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-AFS
+CALLSIGN: G4IVV
+CATEGORY-MODE: MIXED
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: SINGLE-OP
+CATEGORY-STATION: FIXED
+GRID-LOCATOR: JO02DC
+CATEGORY: SF
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+AFS&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from three-digit sent RST report.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6590; excluded rows=4.
+QSO:   144 PH 2026-12-06 1210 G4IVV         59 1 JO02DC          G4CWH/P       59 64 IO92XA
+QSO:   144 PH 2026-12-06 1212 G4IVV         59 2 JO02DC          G4LIP         59 129 IO92JL
+QSO:   144 PH 2026-12-06 1214 G4IVV         59 3 JO02DC          G3PYE/P       59 88 JO02CE
+QSO:   144 PH 2026-12-06 1218 G4IVV         59 4 JO02DC          G4NBS         55 78 JO02AF
+QSO:   144 PH 2026-12-06 1219 G4IVV         59 5 JO02DC          G4ASR         54 104 IO81MX
+QSO:   144 PH 2026-12-06 1228 G4IVV         57 6 JO02DC          G4ZTR         53 78 JO01KW
+QSO:   144 PH 2026-12-06 1230 G4IVV         59 7 JO02DC          G6UW          59 73 JO02AF
+QSO:   144 PH 2026-12-06 1237 G4IVV         59 8 JO02DC          M0GHZ/P       55 125 IO81UN
+QSO:   144 PH 2026-12-06 1240 G4IVV         59 9 JO02DC          G8DOH         59 99 IO92FA
+QSO:   144 PH 2026-12-06 1243 G4IVV         59 10 JO02DC         G4PIQ         59 102 JO02OD
+QSO:   144 PH 2026-12-06 1249 G4IVV         57 11 JO02DC         G4GFI         53 62 IO91VH
+QSO:   144 PH 2026-12-06 1251 G4IVV         59 12 JO02DC         G1MDG/P       57 31 IO91RR
+QSO:   144 PH 2026-12-06 1256 G4IVV         59 13 JO02DC         G4HWA         59 83 IO92ME
+QSO:   144 PH 2026-12-06 1300 G4IVV         59 14 JO02DC         M8VGU         59 48 JO02CB
+QSO:   144 PH 2026-12-06 1303 G4IVV         59 15 JO02DC         G0SKA         57 92 IO91OQ
+QSO:   144 PH 2026-12-06 1306 G4IVV         59 16 JO02DC         M0UHF         59 77 IO91IP
+QSO:   144 CW 2026-12-06 1317 G4IVV         579 17 JO02DC        G7RAU         559 111 IN79JX
+END-OF-LOG:

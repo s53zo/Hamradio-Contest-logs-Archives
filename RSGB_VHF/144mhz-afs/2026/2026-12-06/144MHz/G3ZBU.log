@@ -1,0 +1,29 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-AFS
+CALLSIGN: G3ZBU
+CATEGORY-MODE: SSB
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: SINGLE-OP
+CATEGORY-STATION: FIXED
+GRID-LOCATOR: IO91UB
+CATEGORY: SF
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+AFS&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6590; excluded rows=4.
+QSO:   144 PH 2026-12-06 1141 G3ZBU         59 1 IO91UB          G0XDI         59 50 IO91RP
+QSO:   144 PH 2026-12-06 1142 G3ZBU         53 2 IO91UB          G4GFI         53 43 IO91VH
+QSO:   144 PH 2026-12-06 1144 G3ZBU         53 3 IO91UB          G4PIQ         55 56 JO02OD
+QSO:   144 PH 2026-12-06 1150 G3ZBU         57 4 IO91UB          G4CWH/P       55 52 IO92XA
+QSO:   144 PH 2026-12-06 1152 G3ZBU         57 5 IO91UB          G4LIP         59 117 IO92JL
+QSO:   144 PH 2026-12-06 1154 G3ZBU         57 6 IO91UB          G3XDY         57 62 JO02OB
+QSO:   144 PH 2026-12-06 1252 G3ZBU         57 7 IO91UB          G4NBS         57 92 JO02AF
+QSO:   144 PH 2026-12-06 1253 G3ZBU         57 8 IO91UB          M5BFL         58 56 JO02RJ
+QSO:   144 PH 2026-12-06 1254 G3ZBU         59 9 IO91UB          G1MDG/P       59 33 IO91RR
+QSO:   144 PH 2026-12-06 1256 G3ZBU         55 10 IO91UB         G0JLF/P       57 79 IO81RF
+QSO:   144 PH 2026-12-06 1305 G3ZBU         58 11 IO91UB         F1MKG         59 138 JN08KQ
+QSO:   144 PH 2026-12-06 1311 G3ZBU         59 12 IO91UB         G8DOH         59 109 IO92FA
+END-OF-LOG:

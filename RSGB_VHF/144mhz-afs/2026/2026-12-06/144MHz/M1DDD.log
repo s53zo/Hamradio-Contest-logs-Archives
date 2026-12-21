@@ -1,0 +1,23 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-AFS
+CALLSIGN: M1DDD
+CATEGORY-MODE: SSB
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: SINGLE-OP
+CATEGORY-STATION: FIXED
+GRID-LOCATOR: IO93DG
+CATEGORY: SF
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+AFS&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6590; excluded rows=4.
+QSO:   144 PH 2026-12-06 1301 M1DDD         59 1 IO93DG          G4LIP         59 154 IO92JL
+QSO:   144 PH 2026-12-06 1303 M1DDD         59 2 IO93DG          G3TBK/P       59 91 IO93RA
+QSO:   144 PH 2026-12-06 1330 M1DDD         59 3 IO93DG          G8SEI         59 98 IO92FO
+QSO:   144 PH 2026-12-06 1331 M1DDD         55 4 IO93DG          G4PIQ         55 126 JO02OD
+QSO:   144 PH 2026-12-06 1333 M1DDD         53 5 IO93DG          G1HLT         53 63 IO93JD
+QSO:   144 PH 2026-12-06 1338 M1DDD         51 6 IO93DG          M0GHZ/P       51 158 IO81UN
+END-OF-LOG:

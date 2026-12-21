@@ -1,0 +1,34 @@
+START-OF-LOG: 3.0
+CREATED-BY: RSGB-public-qso-downloader
+CONTEST: RSGB-144MHZ-AFS
+CALLSIGN: GM4DIJ
+CATEGORY-MODE: MIXED
+CATEGORY-BAND: 2M
+CATEGORY-OPERATOR: SINGLE-OP
+CATEGORY-STATION: FIXED
+GRID-LOCATOR: IO85IW
+CATEGORY: SF
+SOAPBOX: Recreated from the public RSGB QSO export; not an original submission.
+SOAPBOX: Source: https://www.rsgbcc.org/cgi-bin/vhfresults.pl?Contest=144MHz+AFS&year=2026
+SOAPBOX: Source band/frequency precision and duplicate rows retained.
+SOAPBOX: Hyphens denote absent reports/exchanges, not invented measured values.
+SOAPBOX: Mode inferred from three-digit sent RST report.
+SOAPBOX: Mode inferred from two-digit sent RS report.
+SOAPBOX: Export source rows=6590; excluded rows=4.
+QSO:   144 PH 2026-12-06 1024 GM4DIJ        59 1 IO85IW          G8SEI         59 22 IO92FO
+QSO:   144 PH 2026-12-06 1028 GM4DIJ        55 2 IO85IW          MM6POV        57 3 IO75TH
+QSO:   144 PH 2026-12-06 1030 GM4DIJ        53 3 IO85IW          GW8ASD        53 12 IO83LB
+QSO:   144 PH 2026-12-06 1032 GM4DIJ        59 4 IO85IW          G4LIP         59 37 IO92JL
+QSO:   144 PH 2026-12-06 1036 GM4DIJ        55 5 IO85IW          G7LRQ         55 28 JO03BC
+QSO:   144 PH 2026-12-06 1038 GM4DIJ        54 6 IO85IW          G4ASR         54 40 IO81MX
+QSO:   144 CW 2026-12-06 1119 GM4DIJ        559 7 IO85IW         G3XDY         559 45 JO02OB
+QSO:   144 CW 2026-12-06 1121 GM4DIJ        559 8 IO85IW         G4ODA         579 61 IO92WS
+QSO:   144 CW 2026-12-06 1129 GM4DIJ        559 9 IO85IW         G0EAK/P       579 50 IO93NI
+QSO:   144 CW 2026-12-06 1134 GM4DIJ        529 10 IO85IW        G4LPP         529 55 JO02SS
+QSO:   144 PH 2026-12-06 1145 GM4DIJ        55 11 IO85IW         M0GHZ/P       55 91 IO81UN
+QSO:   144 PH 2026-12-06 1147 GM4DIJ        59 12 IO85IW         GM4DTH        59 1 IO85JW
+QSO:   144 PH 2026-12-06 1333 GM4DIJ        55 13 IO85IW         G4CWH/P       599 86 IO92XA
+QSO:   144 CW 2026-12-06 1335 GM4DIJ        559 14 IO85IW        G4ZTR         599 86 JO01KW
+QSO:   144 CW 2026-12-06 1336 GM4DIJ        599 15 IO85IW        G4PIQ         599 127 JO02OD
+QSO:   144 CW 2026-12-06 1356 GM4DIJ        529 16 IO85IW        G3PYE/P       559 117 JO02CE
+END-OF-LOG:
