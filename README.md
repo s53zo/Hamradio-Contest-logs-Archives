@@ -76,12 +76,12 @@ requests through this repository's Issues.
 ## Archive Snapshot
 
 <!-- STATS:START -->
-SH6-indexed snapshot counted on 2026-12-21:
+SH6-indexed snapshot counted on 2026-12-23:
 
-- total indexed log files: 2,536,104
-- source/public indexed log files: 2,055,335
-- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 480,769
-- unique source/public callsigns in the SH6 index: 186,043
+- total indexed log files: 2,543,086
+- source/public indexed log files: 2,060,614
+- reconstructed mock log files in `RECONSTRUCTED_LOGS/`: 482,472
+- unique source/public callsigns in the SH6 index: 186,240
 - contest roots in the SH6 index: 39
 - SQLite shard files in `SH6/`: 256
 <!-- STATS:END -->
@@ -96,7 +96,7 @@ directories are not indexed.
 | Top-level directory | Available years | Indexed logs |
 |---|---|---:|
 | 9A HRS Contest | 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 21,687 |
-| ARRL | 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 331,538 |
+| ARRL | 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 338,520 |
 | CQ160 | 2022, 2023, 2024, 2025, 2026 | 17,838 |
 | CQWPX | 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 272,647 |
 | CQWPXRTTY | 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 62,174 |
