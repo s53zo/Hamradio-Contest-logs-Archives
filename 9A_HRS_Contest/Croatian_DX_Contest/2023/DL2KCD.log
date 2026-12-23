@@ -13,7 +13,7 @@ SOAPBOX: Public error-summary rows are ignored.
 SOAPBOX: Source: https://www.hamradio.hr/hfrobot/hfcc_log.php?What=vloghtmoc&CID=2023-12-16&ID=DL2KCD
 SOAPBOX: Source category label: CHECKLOG.
 SOAPBOX: Published QSO count: 3.
-QSO: 28000 CW 2023-12-17 1146 DL2KCD        599 0001 28    P3X           599 0000 00   
-QSO: 14000 CW 2023-12-17 1314 DL2KCD        599 0002 28    LX90RTL       599 0000 00   
-QSO: 14000 CW 2023-12-17 1339 DL2KCD        599 0003 28    EI0W          599 0000 00   
+QSO: 28000 CW 2023-12-17 1146 DL2KCD        599 28         P3X           599 00
+QSO: 14000 CW 2023-12-17 1314 DL2KCD        599 28         LX90RTL       599 00
+QSO: 14000 CW 2023-12-17 1339 DL2KCD        599 28         EI0W          599 00
 END-OF-LOG:

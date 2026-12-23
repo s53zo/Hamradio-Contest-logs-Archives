@@ -13,7 +13,7 @@ SOAPBOX: Public error-summary rows are ignored.
 SOAPBOX: Source: https://www.hamradio.hr/hfrobot/hfcc_log.php?What=vloghtmoc&CID=2024-12-21&ID=RT3K
 SOAPBOX: Source category label: CHECKLOG.
 SOAPBOX: Published QSO count: 3.
-QSO: 21026 CW 2024-12-22 1145 RT3K          599 0001 29    RX9CC         173 0000 0O   
-QSO: 21030 CW 2024-12-22 1152 RT3K          599 0002 29    IQ9RG         501 0000 4O   
-QSO: 21005 CW 2024-12-22 1153 RT3K          599 0003 29    AC1ZF         187 0000 7W   
+QSO: 21026 CW 2024-12-22 1145 RT3K          599 29         RX9CC         173 0O
+QSO: 21030 CW 2024-12-22 1152 RT3K          599 29         IQ9RG         501 4O
+QSO: 21005 CW 2024-12-22 1153 RT3K          599 29         AC1ZF         187 7W
 END-OF-LOG:

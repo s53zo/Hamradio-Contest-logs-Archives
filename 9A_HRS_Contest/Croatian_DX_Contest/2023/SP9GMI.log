@@ -13,8 +13,8 @@ SOAPBOX: Public error-summary rows are ignored.
 SOAPBOX: Source: https://www.hamradio.hr/hfrobot/hfcc_log.php?What=vloghtmoc&CID=2023-12-16&ID=SP9GMI
 SOAPBOX: Source category label: CHECKLOG.
 SOAPBOX: Published QSO count: 4.
-QSO: 07000 CW 2023-12-17 0154 SP9GMI        599 0001 28    N5RZ          599 0000 07   
-QSO: 07000 CW 2023-12-17 0157 SP9GMI        599 0002 28    OR5T          599 0000 27   
-QSO: 07000 CW 2023-12-17 0159 SP9GMI        599 0003 28    YQ6A          599 0000 28   
-QSO: 07000 CW 2023-12-17 0201 SP9GMI        599 0004 28    N8II          599 0000 08   
+QSO: 07000 CW 2023-12-17 0154 SP9GMI        599 28         N5RZ          599 07
+QSO: 07000 CW 2023-12-17 0157 SP9GMI        599 28         OR5T          599 27
+QSO: 07000 CW 2023-12-17 0159 SP9GMI        599 28         YQ6A          599 28
+QSO: 07000 CW 2023-12-17 0201 SP9GMI        599 28         N8II          599 08
 END-OF-LOG:

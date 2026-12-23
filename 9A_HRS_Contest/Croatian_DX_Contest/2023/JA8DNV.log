@@ -13,7 +13,7 @@ SOAPBOX: Public error-summary rows are ignored.
 SOAPBOX: Source: https://www.hamradio.hr/hfrobot/hfcc_log.php?What=vloghtmoc&CID=2023-12-16&ID=JA8DNV
 SOAPBOX: Source category label: CHECKLOG.
 SOAPBOX: Published QSO count: 3.
-QSO: 03511 CW 2023-12-16 2001 JA8DNV        599 0001 45    P3X           599 0000 39   
-QSO: 07017 CW 2023-12-17 1207 JA8DNV        599 0002 45    R8TT          599 0000 30   
-QSO: 03507 CW 2023-12-17 1213 JA8DNV        599 0003 45    KN7Y          599 0000 06   
+QSO: 03511 CW 2023-12-16 2001 JA8DNV        599 45         P3X           599 39
+QSO: 07017 CW 2023-12-17 1207 JA8DNV        599 45         R8TT          599 30
+QSO: 03507 CW 2023-12-17 1213 JA8DNV        599 45         KN7Y          599 06
 END-OF-LOG:
